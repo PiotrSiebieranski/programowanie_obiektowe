@@ -8,9 +8,9 @@ int main() {
   {
     std::vector<std::unique_ptr<WartoscLiczbowa>> vec;
     vec.push_back(std::make_unique<Liczba>(5));
-    vec.push_back(std::make_unique<Liczba>(7));
+    vec.push_back(std::make_unique<Complex>(7, 32));
 
-    for (auto &wartosc_liczbowa : vec)
+    for (const auto &wartosc_liczbowa : vec)
       std::cout << wartosc_liczbowa->modul() << '\n';
   }
 

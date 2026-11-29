@@ -24,6 +24,7 @@ std::ostream &operator<<(std::ostream &out, const Complex &l) {
 double Complex::modul() {
   return std::sqrt(re * re + im * im);
 }
+
 void Complex::wypisz(std::ostream &out) {
   out << *this;
 }
