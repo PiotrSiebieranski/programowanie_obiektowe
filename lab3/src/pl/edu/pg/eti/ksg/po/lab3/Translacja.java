@@ -1,3 +1,5 @@
+package pl.edu.pg.eti.ksg.po.lab3;
+
 public class Translacja implements Transformacja {
 
     private final double dX, dY;

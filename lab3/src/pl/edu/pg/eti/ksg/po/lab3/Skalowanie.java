@@ -1,3 +1,5 @@
+package pl.edu.pg.eti.ksg.po.lab3;
+
 public class Skalowanie implements Transformacja {
 
     private final double skalaX, skalaY;
